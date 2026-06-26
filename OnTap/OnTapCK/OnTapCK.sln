@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnTapCK", "OnTapCK\OnTapCK.csproj", "{6AFFF94B-522A-4DF5-A18F-822599DAFB4C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AFFF94B-522A-4DF5-A18F-822599DAFB4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AFFF94B-522A-4DF5-A18F-822599DAFB4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AFFF94B-522A-4DF5-A18F-822599DAFB4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AFFF94B-522A-4DF5-A18F-822599DAFB4C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {918A9D81-AA32-4BAD-B23B-AE1946C1525E}
+	EndGlobalSection
+EndGlobal

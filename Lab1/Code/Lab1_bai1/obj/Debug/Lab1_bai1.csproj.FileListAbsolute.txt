@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\bin\Debug\Lab1_bai1.exe.config
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\bin\Debug\Lab1_bai1.exe
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\bin\Debug\Lab1_bai1.pdb
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\obj\Debug\Lab1_bai1.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\obj\Debug\Lab1_bai1.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\obj\Debug\Lab1_bai1.exe
+D:\LaptrinhHDT\Lab1\Lab1_bai1\Lab1_bai1\obj\Debug\Lab1_bai1.pdb

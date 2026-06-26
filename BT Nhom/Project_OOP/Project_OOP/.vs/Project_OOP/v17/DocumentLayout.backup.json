@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LaptrinhHDT\\BT Nhom\\Project_OOP\\Project_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\laptrinhhdt\\bt nhom\\project_oop\\project_oop\\tetrisgame\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\laptrinhhdt\\bt nhom\\project_oop\\project_oop\\tetrisgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "D:\\LaptrinhHDT\\BT Nhom\\Project_OOP\\Project_OOP\\TetrisGame\\GameState.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\GameState.cs",
+              "ToolTip": "D:\\LaptrinhHDT\\BT Nhom\\Project_OOP\\Project_OOP\\TetrisGame\\GameState.cs",
+              "RelativeToolTip": "TetrisGame\\GameState.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwEEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T00:07:13.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\LaptrinhHDT\\BT Nhom\\Project_OOP\\Project_OOP\\TetrisGame\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\LaptrinhHDT\\BT Nhom\\Project_OOP\\Project_OOP\\TetrisGame\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TetrisGame\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAAAMoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T23:14:59.247Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

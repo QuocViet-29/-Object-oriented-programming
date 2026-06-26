@@ -1,0 +1,10 @@
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.Form1.resources
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.Properties.Resources.resources
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.csproj.GenerateResource.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\bin\Debug\Baihoc.exe.config
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\bin\Debug\Baihoc.exe
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\bin\Debug\Baihoc.pdb
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.exe
+D:\LaptrinhHDT\Baituhoc\Baihoc\Baihoc\obj\Debug\Baihoc.pdb

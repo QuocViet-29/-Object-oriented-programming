@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\obj\Debug\OOP.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\obj\Debug\OOP.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\bin\Debug\OOP.exe.config
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\bin\Debug\OOP.exe
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\bin\Debug\OOP.pdb
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\obj\Debug\OOP.exe
+D:\LaptrinhHDT\Baituhoc\OOP\OOP\obj\Debug\OOP.pdb

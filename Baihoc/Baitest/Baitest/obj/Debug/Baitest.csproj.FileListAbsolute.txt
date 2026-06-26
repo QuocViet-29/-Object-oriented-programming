@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\bin\Debug\Baitest.exe.config
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\bin\Debug\Baitest.exe
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\bin\Debug\Baitest.pdb
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\obj\Debug\Baitest.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\obj\Debug\Baitest.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\obj\Debug\Baitest.exe
+D:\LaptrinhHDT\Baihoc\Baitest\Baitest\obj\Debug\Baitest.pdb

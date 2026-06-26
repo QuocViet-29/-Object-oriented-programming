@@ -1,0 +1,10 @@
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\bin\Debug\PTB1.exe.config
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\bin\Debug\PTB1.exe
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\bin\Debug\PTB1.pdb
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.Form1.resources
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.Properties.Resources.resources
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.csproj.GenerateResource.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.exe
+D:\LaptrinhHDT\Baituhoc\Baihoc\PTB1\obj\Debug\PTB1.pdb

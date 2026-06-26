@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\bin\Debug\Topic5.exe.config
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\bin\Debug\Topic5.exe
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\bin\Debug\Topic5.pdb
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\obj\Debug\Topic5.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\obj\Debug\Topic5.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\obj\Debug\Topic5.exe
+D:\LaptrinhHDT\Baihoc\BaiC4\Topic5\obj\Debug\Topic5.pdb

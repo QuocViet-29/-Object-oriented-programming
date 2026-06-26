@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\bin\Debug\BaiThuCk.exe.config
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\bin\Debug\BaiThuCk.exe
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\bin\Debug\BaiThuCk.pdb
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\obj\Debug\BaiThuCk.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\obj\Debug\BaiThuCk.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\obj\Debug\BaiThuCk.exe
+D:\LaptrinhHDT\Baituhoc\BaiThuCk\BaiThuCk\obj\Debug\BaiThuCk.pdb

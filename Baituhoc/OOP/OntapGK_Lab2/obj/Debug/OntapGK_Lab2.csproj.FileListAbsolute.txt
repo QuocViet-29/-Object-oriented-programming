@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\bin\Debug\OntapGK_Lab2.exe.config
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\bin\Debug\OntapGK_Lab2.exe
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\bin\Debug\OntapGK_Lab2.pdb
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\obj\Debug\OntapGK_Lab2.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\obj\Debug\OntapGK_Lab2.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\obj\Debug\OntapGK_Lab2.exe
+D:\LaptrinhHDT\Baituhoc\OOP\OntapGK_Lab2\obj\Debug\OntapGK_Lab2.pdb

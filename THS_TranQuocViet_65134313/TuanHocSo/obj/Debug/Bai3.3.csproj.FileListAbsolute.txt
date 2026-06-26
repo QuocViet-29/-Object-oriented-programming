@@ -1,0 +1,7 @@
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\bin\Debug\TuanHocSo.exe.config
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\bin\Debug\TuanHocSo.exe
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\bin\Debug\TuanHocSo.pdb
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\obj\Debug\Bai3.3.csproj.AssemblyReference.cache
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\obj\Debug\Bai3.3.csproj.CoreCompileInputs.cache
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\obj\Debug\TuanHocSo.exe
+D:\ZaloDownload\TuanHocSo\THS_TranQuocViet_65134313\TuanHocSo\obj\Debug\TuanHocSo.pdb

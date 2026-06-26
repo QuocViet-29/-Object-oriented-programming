@@ -1,0 +1,46 @@
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\App.g.cs
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_MarkupCompile.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_MarkupCompile.lref
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.deps.json
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.runtimeconfig.json
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.dll
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.pdb
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\MainWindow.baml
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.g.resources
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.AssemblyInfoInputs.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.AssemblyInfo.cs
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.csproj.CoreCompileInputs.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.dll
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\refint\TetrisGame.dll
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.pdb
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.genruntimeconfig.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\ref\TetrisGame.dll
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_Content.g.cs
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisAssets\gameover.mp3
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisAssets\tetris music.mp3
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisAssets\gameover.mp3
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisAssets\tetris music.mp3
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.exe
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.deps.json
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.runtimeconfig.json
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.dll
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\bin\Debug\net8.0-windows\TetrisGame.pdb
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\App.g.cs
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_Content.g.cs
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_MarkupCompile.cache
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame_MarkupCompile.lref
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\MainWindow.baml
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.g.resources
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.AssemblyInfoInputs.cache
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.AssemblyInfo.cs
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.dll
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\refint\TetrisGame.dll
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.pdb
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\TetrisGame.genruntimeconfig.cache
+D:\LaptrinhHDT\BT Nhom\Project_OOP\Project_OOP\TetrisGame\obj\Debug\net8.0-windows\ref\TetrisGame.dll

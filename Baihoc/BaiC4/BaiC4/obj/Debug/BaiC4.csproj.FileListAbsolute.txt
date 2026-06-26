@@ -1,0 +1,7 @@
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\bin\Debug\BaiC4.exe.config
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\bin\Debug\BaiC4.exe
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\bin\Debug\BaiC4.pdb
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\obj\Debug\BaiC4.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\obj\Debug\BaiC4.csproj.CoreCompileInputs.cache
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\obj\Debug\BaiC4.exe
+D:\LaptrinhHDT\Baihoc\BaiC4\BaiC4\obj\Debug\BaiC4.pdb

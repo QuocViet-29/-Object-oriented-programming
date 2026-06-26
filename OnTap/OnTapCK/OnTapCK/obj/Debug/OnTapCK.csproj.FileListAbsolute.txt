@@ -1,0 +1,2 @@
+D:\LaptrinhHDT\OnTap\OnTapCK\OnTapCK\obj\Debug\OnTapCK.csproj.AssemblyReference.cache
+D:\LaptrinhHDT\OnTap\OnTapCK\OnTapCK\obj\Debug\OnTapCK.csproj.CoreCompileInputs.cache
